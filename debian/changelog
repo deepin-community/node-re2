@@ -1,3 +1,9 @@
+node-re2 (1.18.0+~cs2.13.8-1deepin0+rb1) unstable; urgency=medium
+
+  * No source change upload to rebuild against libnode115.
+
+ -- lichenggang <lichenggang@uniontech.com>  Mon, 07 Dec 2026 21:55:29 +0800
+
 node-re2 (1.18.0+~cs2.13.8-1) unstable; urgency=medium
 
   * Team upload
