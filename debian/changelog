@@ -1,4 +1,4 @@
-node-re2 (1.18.0+~cs2.13.8-1deepin0+rb1) unstable; urgency=medium
+node-re2 (1.18.0+~cs2.13.8-1deepin1) unstable; urgency=medium
 
   * No source change upload to rebuild against libnode115.
 
